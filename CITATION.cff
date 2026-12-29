@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: tandem-cache
+abstract: "Memory and Valkey or Redis working as one cache: the server keeps every copy in memory up to date, and a slow server never holds a request back"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/tandem-cache
+license: MIT
+version: 1.0.0
+date-released: "2026-12-29"
